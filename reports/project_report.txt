@@ -1,0 +1,180 @@
+E-COMMERCE CONSUMER BEHAVIOR ANALYSIS
+==================================================
+
+Total Customers : 1000
+Total Columns   : 28
+
+COLUMN NAMES
+------------------------------
+Customer_ID
+Age
+Gender
+Income_Level
+Marital_Status
+Education_Level
+Occupation
+Location
+Purchase_Category
+Purchase_Amount
+Frequency_of_Purchase
+Purchase_Channel
+Brand_Loyalty
+Product_Rating
+Time_Spent_on_Product_Research(hours)
+Social_Media_Influence
+Discount_Sensitivity
+Return_Rate
+Customer_Satisfaction
+Engagement_with_Ads
+Device_Used_for_Shopping
+Payment_Method
+Time_of_Purchase
+Discount_Used
+Customer_Loyalty_Program_Member
+Purchase_Intent
+Shipping_Preference
+Time_to_Decision
+
+MISSING VALUES
+------------------------------
+Customer_ID                                0
+Age                                        0
+Gender                                     0
+Income_Level                               0
+Marital_Status                             0
+Education_Level                            0
+Occupation                                 0
+Location                                   0
+Purchase_Category                          0
+Purchase_Amount                            0
+Frequency_of_Purchase                      0
+Purchase_Channel                           0
+Brand_Loyalty                              0
+Product_Rating                             0
+Time_Spent_on_Product_Research(hours)      0
+Social_Media_Influence                   247
+Discount_Sensitivity                       0
+Return_Rate                                0
+Customer_Satisfaction                      0
+Engagement_with_Ads                      256
+Device_Used_for_Shopping                   0
+Payment_Method                             0
+Time_of_Purchase                           0
+Discount_Used                              0
+Customer_Loyalty_Program_Member            0
+Purchase_Intent                            0
+Shipping_Preference                        0
+Time_to_Decision                           0
+dtype: int64
+
+DATA TYPES
+------------------------------
+Customer_ID                                  str
+Age                                        int64
+Gender                                       str
+Income_Level                                 str
+Marital_Status                               str
+Education_Level                              str
+Occupation                                   str
+Location                                     str
+Purchase_Category                            str
+Purchase_Amount                              str
+Frequency_of_Purchase                      int64
+Purchase_Channel                             str
+Brand_Loyalty                              int64
+Product_Rating                             int64
+Time_Spent_on_Product_Research(hours)    float64
+Social_Media_Influence                       str
+Discount_Sensitivity                         str
+Return_Rate                                int64
+Customer_Satisfaction                      int64
+Engagement_with_Ads                          str
+Device_Used_for_Shopping                     str
+Payment_Method                               str
+Time_of_Purchase                             str
+Discount_Used                               bool
+Customer_Loyalty_Program_Member             bool
+Purchase_Intent                              str
+Shipping_Preference                          str
+Time_to_Decision                           int64
+dtype: object
+
+PURCHASE CATEGORY DISTRIBUTION
+------------------------------
+Purchase_Category
+Electronics                  54
+Sports & Outdoors            51
+Home Appliances              50
+Jewelry & Accessories        50
+Toys & Games                 47
+Gardening & Outdoors         44
+Food & Beverages             44
+Animal Feed                  44
+Packages)                    43
+Software & Apps              43
+Furniture                    41
+Mobile Accessories           41
+Health Care                  41
+Baby Products                41
+Health Supplements           41
+Groceries                    41
+Office Supplies              38
+Travel & Leisure (Flights    38
+Books                        37
+Luxury Goods                 37
+Hotels                       36
+Arts & Crafts                34
+Beauty & Personal Care       34
+Clothing                     30
+Name: count, dtype: int64
+
+GENDER DISTRIBUTION
+------------------------------
+Gender
+Female         452
+Male           449
+Bigender        20
+Agender         19
+Genderfluid     17
+Non-binary      16
+Polygender      15
+Genderqueer     12
+Name: count, dtype: int64
+
+PURCHASE CHANNEL DISTRIBUTION
+------------------------------
+Purchase_Channel
+Mixed       340
+Online      334
+In-Store    326
+Name: count, dtype: int64
+
+RETURN RATE DISTRIBUTION
+------------------------------
+Return_Rate
+0    352
+1    342
+2    306
+Name: count, dtype: int64
+
+CUSTOMER SATISFACTION DISTRIBUTION
+------------------------------
+Customer_Satisfaction
+1     111
+6     109
+3     104
+9     102
+8     102
+7     101
+2     100
+4      99
+5      87
+10     85
+Name: count, dtype: int64
+
+PROJECT CONCLUSION
+------------------------------
+Customer behavior data was analyzed successfully.
+Various visualizations were generated.
+Purchase patterns, customer satisfaction,
+return behavior, and shopping preferences were studied.
